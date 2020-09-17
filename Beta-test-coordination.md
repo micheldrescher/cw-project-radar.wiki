@@ -34,4 +34,4 @@ As the testing progresses and matures, this wiki will mature, too, and grow in c
   - Will be made available upon request
 
 ## Test plan
-The test plan will be managed and updated here.
+The test plan will be managed and updated [here](https://github.com/micheldrescher/cw-project-radar/wiki/Beta-test-plan).
